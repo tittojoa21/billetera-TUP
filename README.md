@@ -2,6 +2,8 @@
 
 Aplicación web de billetera virtual hecha con **Python y Flask** para la Tecnicatura Universitaria en Programación.
 
+🔗 Demo: https://billetera-tup.vercel.app (los datos de la demo se reinician cada tanto)
+
 
 ## Funcionalidades
 - Registro e inicio de sesión de usuarios, con contraseñas encriptadas con bcrypt y sesiones con Flask-Login
