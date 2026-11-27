@@ -2,7 +2,7 @@
 
 Aplicación web de billetera virtual hecha con **Python y Flask** para la Tecnicatura Universitaria en Programación.
 
-🔗 Demo: https://billetera-tup.vercel.app (los datos de la demo se reinician cada tanto)
+🔗 Demo: https://billetera-tup.vercel.app
 
 
 ## Funcionalidades
@@ -15,9 +15,10 @@ Aplicación web de billetera virtual hecha con **Python y Flask** para la Tecnic
 
 ## Tecnologías
 - **Backend:** Python, Flask, Flask-Login, Flask-Bcrypt
-- **Base de datos:** SQLite con SQLAlchemy y migraciones con Alembic (Flask-Migrate)
+- **Base de datos:** SQLAlchemy con migraciones de Alembic (Flask-Migrate). SQLite en local y PostgreSQL (Neon) en producción
 - **Frontend:** plantillas Jinja2, HTML, CSS y JavaScript
 - Configuración separada para desarrollo y producción, con variables de entorno y logging
+- Desplegada en Vercel
 
 ## Cómo correrlo
 ```bash
